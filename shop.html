@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f1f4f6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#586064",
+                    "secondary-container": "#d1e4fb",
+                    "surface-container-highest": "#dbe4e7",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-container": "#415366",
+                    "outline-variant": "#abb3b7",
+                    "tertiary-fixed": "#f4f3f3",
+                    "on-primary-container": "#525151",
+                    "secondary-fixed-dim": "#c3d6ed",
+                    "tertiary": "#5e5f5f",
+                    "inverse-surface": "#0c0f10",
+                    "inverse-on-surface": "#9b9d9e",
+                    "on-surface": "#2b3437",
+                    "error-dim": "#4e0309",
+                    "on-error": "#fff7f6",
+                    "error-container": "#fe8983",
+                    "tertiary-fixed-dim": "#e5e5e5",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "error": "#9f403d",
+                    "surface-container": "#eaeff1",
+                    "primary-container": "#e5e2e1",
+                    "surface-variant": "#dbe4e7",
+                    "secondary": "#4f6174",
+                    "primary-dim": "#535252",
+                    "surface-container-high": "#e3e9ec",
+                    "on-tertiary": "#f9f9f9",
+                    "on-tertiary-fixed": "#484a4a",
+                    "surface": "#f8f9fa",
+                    "background": "#f8f9fa",
+                    "inverse-primary": "#ffffff",
+                    "tertiary-dim": "#525354",
+                    "on-secondary": "#f7f9ff",
+                    "on-primary-fixed": "#403f3f",
+                    "secondary-fixed": "#d1e4fb",
+                    "primary": "#5f5e5e",
+                    "on-primary": "#faf7f6",
+                    "on-secondary-fixed-variant": "#4b5d70",
+                    "secondary-dim": "#435568",
+                    "tertiary-container": "#f4f3f3",
+                    "surface-bright": "#f8f9fa",
+                    "on-error-container": "#752121",
+                    "on-tertiary-fixed-variant": "#656667",
+                    "on-background": "#2b3437",
+                    "on-tertiary-container": "#5a5c5c",
+                    "outline": "#737c7f",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "on-secondary-fixed": "#2f4153",
+                    "primary-fixed": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .tonal-shift { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-neutral-50/80 backdrop-blur-xl transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-8 md:px-20 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-neutral-900 font-headline cursor-pointer" onclick="window.location.href='index.html'">CURATOR</div>
+<nav class="hidden md:flex items-center space-x-12 font-headline tracking-tight font-medium text-sm">
+<a class="text-neutral-500 hover:text-neutral-800 transition-all duration-300 ease-in-out" href="index.html">Home</a>
+<a class="text-neutral-900 border-b-2 border-neutral-900 pb-1 transition-all duration-300 ease-in-out" href="shop.html">Shop</a>
+<a class="text-neutral-500 hover:text-neutral-800 transition-all duration-300 ease-in-out" href="cart.html">Cart</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-surface-container px-4 py-2 rounded-full border-none">
+<span class="material-symbols-outlined text-outline text-lg" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm ml-2 placeholder:text-outline-variant" placeholder="Search curated..." type="text"/>
+</div>
+<button class="scale-95 active:scale-100 transition-transform flex items-center" onclick="window.location.href='cart.html'">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="md:hidden">
+<span class="material-symbols-outlined text-2xl" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-24 px-8 md:px-20 max-w-screen-2xl mx-auto">
+<!-- Shop Header & Editorial Filter -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter text-on-surface mb-4">Shop</h1>
+<p class="text-on-surface-variant max-w-md font-body leading-relaxed">A meticulously curated collection of essential objects, designed for the modern minimalist home.</p>
+</div>
+<div class="flex items-center gap-4 overflow-x-auto no-scrollbar pb-2">
+<span class="text-xs font-label font-bold uppercase tracking-widest text-on-surface-variant whitespace-nowrap">Filter by:</span>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface text-sm font-medium whitespace-nowrap hover:bg-surface-dim transition-colors">Furniture</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-on-surface text-sm font-medium whitespace-nowrap hover:bg-surface-dim transition-colors">Lighting</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-on-surface text-sm font-medium whitespace-nowrap hover:bg-surface-dim transition-colors">Textiles</button>
+<button class="px-6 py-2 rounded-full bg-surface-container text-on-surface text-sm font-medium whitespace-nowrap hover:bg-surface-dim transition-colors">Art</button>
+</div>
+</div>
+</section>
+<!-- Product Grid Cluster -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
+<!-- Product Card 1: Large Editorial -->
+<div class="group relative md:col-span-2 lg:col-span-1">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Sculptural Ceramic Vase" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" data-alt="Minimalist tall sculptural ceramic vase on a white marble pedestal with soft window light casting long shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCAqRoEwvwKyoSC-G64UvpqsiW9AxvJ4VkP7bvHMI5XdcN9Dltador36wprRz-8hm3acJ0jo6shZ5DRTEbVraxu6npGZ-F2ol310vYrI2Zut0EXlhTldq_lYqWHdkJRvq3DJjCJYWb-zYDDfxdwW_5erA7HANbx1rmySzTg1pIH-ingO9A93OPwzNNkLXO3YIEZLXSvg6WiDnr_bF-iwd_RjIOnZCKWARjWMRqvlh0mmbier7negiZO8nLvgbwlLcL1hdT3k6QWO9g"/>
+<button class="absolute bottom-6 right-6 bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined text-on-surface" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Kanso Vase No. 04</h3>
+<p class="text-on-surface-variant text-sm mt-1">Matte Stone Ceramic</p>
+</div>
+<span class="font-headline text-lg font-medium">$180.00</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Woven Linen Cushion" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" data-alt="Detail of a heavy textured oatmeal colored linen cushion on a light grey designer chair in a bright minimal room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1xC5G7HdnO2BdmPljberumVQ_oCY5FlpJupqOubVbi4zYcmeLnmHvMgcoQYJcJFOQZVqFt4pqkNCvAjpNzVyIU4W3mPKvEXy9itb1vRN0SvrQxl6P54m1DKMtohzVIiYg3hUW2Dz1rBiT-pXMgYNc244s4IFfhjFYfvLN2bcNh6HdFuPqGR5-Z3LnTwGLDmQahGEwrVhrSyRTNh2zWJj0UBDCH9RRkBV0-xmh01fP8mSSXCFM6AOvrubXit_g6hlLP_bqq2qN_kIO"/>
+<button class="absolute bottom-6 right-6 bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined text-on-surface" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Oatmeal Linen Cushion</h3>
+<p class="text-on-surface-variant text-sm mt-1">100% Belgian Linen</p>
+</div>
+<span class="font-headline text-lg font-medium">$85.00</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Minimalist Table Lamp" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" data-alt="Architectural black metal table lamp with a geometric silhouette on a dark oak desk with soft mood lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFgtz3vjyAwShqwnWVANT9RSOXqvn20aj3On7CbUk89ueJ_HMks_salq60epEgjUDbduq5s8IGXLpaE4C2rSfBuKKHUuSU3fd5mBKPZ32-mhzkrqNa4t3DEKWAQPOZp3bTITQwxVH98V9YT2pxa3IX6FGx8lOssub_kDCcAAD2vRCO43NMUMh2PEF1AZQX_nmg3DPuv3hn8wGNnyE1vHtis93MDpBGl1KpMMMGBnJe_4u8ormnWs2ETSp7DT8o1QvB4nVRlzk-rbge"/>
+<button class="absolute bottom-6 right-6 bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined text-on-surface" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Axis Table Lamp</h3>
+<p class="text-on-surface-variant text-sm mt-1">Powder Coated Aluminum</p>
+</div>
+<span class="font-headline text-lg font-medium">$240.00</span>
+</div>
+</div>
+<!-- Bento Layout Shift: Featured Card -->
+<div class="md:col-span-2 lg:col-span-3 grid grid-cols-1 md:grid-cols-2 bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="h-[400px] md:h-auto overflow-hidden">
+<img alt="Premium Sofa" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-102" data-alt="Wide shot of a modular light grey fabric sofa in a spacious loft apartment with floor to ceiling windows and plant shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgDnImNgII-2VPeOOw4UwLSFhpuu_-mnIqXoSoQBMgH-tUkSMz-9oap1i6KwPTwPnD23vzn1udjnRzpMUZrUcQa35x_z1gVUAI910GimYlRdoKZJYL03UWncpqNnvxviJDIDFvmZUqiHZ3xaZqkIRgir5LBbhmJE_vldvwFZlwG5iIK6xSFzHXyMZjFP4rorpnba_orXmyV9C91ACThfm09_RXNmkeSVgg7fYdjnTBRdF454ws6_PZPUMBBwZstlzfYI85ymC0M7Ac"/>
+</div>
+<div class="p-12 md:p-20 flex flex-col justify-center">
+<span class="text-xs font-label font-bold uppercase tracking-widest text-primary mb-4">Limited Edition</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tighter mb-6 leading-none">The Modular Sectional</h2>
+<p class="text-on-surface-variant text-lg mb-10 leading-relaxed max-w-md">Ultimate comfort meets architectural rigor. Our signature seating collection now available in Charcoal Wool.</p>
+<button class="w-fit bg-primary text-on-primary px-10 py-4 rounded-md font-headline font-semibold hover:bg-primary-dim transition-all duration-300 flex items-center gap-3">
+                        Shop Collection <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Skeleton Loading State Placeholder -->
+<div class="group relative animate-pulse">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-lg"></div>
+<div class="mt-6 space-y-3">
+<div class="h-6 w-2/3 bg-surface-container-highest rounded"></div>
+<div class="h-4 w-1/3 bg-surface-container-highest rounded"></div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Wooden Coffee Table" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" data-alt="Close-up of a low profile solid walnut coffee table with clean lines and visible wood grain texture in a sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4jEvZL_yAkj6SmNk3CiMicUf7nztDP345ErHl6VU8PkiYW12i7s69S4m2PLV6hLWbH4EeRUzgzFknaCyiloQoPSUP68yMLl7z6lygpMVvLWWG1RvLdFV6XS8wG4yTrXgvCktZ7MUWoGmHjq-Wc0EWFnQ9GKfoby8F1w6BWUT09e9JC6Q3FnPiIR3S4AJm3UE1pvZxfJBIOR_YnxcQI6dXIOK3r8QPst4hIhnR9x_da_HZbqImFUJxPoUqclQIRhx_1jgoqsrMU--T"/>
+<button class="absolute bottom-6 right-6 bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined text-on-surface" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Svelte Walnut Plinth</h3>
+<p class="text-on-surface-variant text-sm mt-1">Solid American Walnut</p>
+</div>
+<span class="font-headline text-lg font-medium">$1,200.00</span>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group relative">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Framed Abstract Art" class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" data-alt="Large minimalist framed abstract charcoal painting hanging on a textured white gallery wall with warm spot lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzo9Fze3v7WHs5EU1-1CTVhAPuDX-QyFxVtQ9iWp540Q5vOmmmi7ERm7Ph9xPbcajQgAWn9-f1obMX3Ecz0C9Ye0QzpFFR8HzzCH1OCBhW6cDVW8T4aQChx8Bb3qu8Yi1Qdrsv4QxPnk8UDMYyc8OUBm3uuqNlKdbI9lm7Nap-viW6LrBu6TydRqaJw2JfXxGyoKPi1bIdjoFW8QP38XvlhI0vit-eqwhHOfzoDnyEHxVCmi2yDmc5MKkaTpfpkGNlx9Qh7abv94nc"/>
+<button class="absolute bottom-6 right-6 bg-surface-container-lowest/80 backdrop-blur-md p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-4 group-hover:translate-y-0 shadow-sm">
+<span class="material-symbols-outlined text-on-surface" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-semibold tracking-tight">Nocturne Print 01</h3>
+<p class="text-on-surface-variant text-sm mt-1">Giclée on Archival Paper</p>
+</div>
+<span class="font-headline text-lg font-medium">$320.00</span>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-24 flex justify-center items-center gap-8 border-t border-surface-container-highest pt-12">
+<button class="text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="west">west</span> Previous
+            </button>
+<div class="flex items-center gap-6 font-headline font-medium">
+<span class="text-on-surface border-b-2 border-on-surface px-1">1</span>
+<span class="text-on-surface-variant hover:text-on-surface cursor-pointer">2</span>
+<span class="text-on-surface-variant hover:text-on-surface cursor-pointer">3</span>
+</div>
+<button class="text-on-surface hover:text-on-surface transition-colors flex items-center gap-2">
+                Next <span class="material-symbols-outlined" data-icon="east">east</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-100 dark:bg-neutral-950 w-full py-12 px-8 md:px-20 border-t-0 tonal-shift">
+<div class="flex flex-col md:flex-row justify-between items-start gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-bold text-neutral-900 font-headline uppercase tracking-tighter">CURATOR</div>
+<p class="text-neutral-500 max-w-xs text-sm leading-relaxed">Defining the interface between living and art. Thoughtfully objects for the refined soul.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs tracking-widest uppercase font-bold text-neutral-900">Explore</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors" href="#">Journal</a>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs tracking-widest uppercase font-bold text-neutral-900">Support</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors" href="#">Shipping</a>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors" href="#">Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label text-xs tracking-widest uppercase font-bold text-neutral-900">Legal</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 hover:text-neutral-900 transition-colors" href="#">Privacy</a>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-neutral-200/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-inter text-[10px] tracking-widest uppercase text-neutral-400">© 2024 THE EDITORIAL MINIMALIST. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-neutral-400 hover:text-neutral-900 cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-neutral-400 hover:text-neutral-900 cursor-pointer" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

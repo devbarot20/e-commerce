@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CURATOR | The Editorial Minimalist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f1f4f6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#586064",
+                    "secondary-container": "#d1e4fb",
+                    "surface-container-highest": "#dbe4e7",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-container": "#415366",
+                    "outline-variant": "#abb3b7",
+                    "tertiary-fixed": "#f4f3f3",
+                    "on-primary-container": "#525151",
+                    "secondary-fixed-dim": "#c3d6ed",
+                    "tertiary": "#5e5f5f",
+                    "inverse-surface": "#0c0f10",
+                    "inverse-on-surface": "#9b9d9e",
+                    "on-surface": "#2b3437",
+                    "error-dim": "#4e0309",
+                    "on-error": "#fff7f6",
+                    "error-container": "#fe8983",
+                    "tertiary-fixed-dim": "#e5e5e5",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "error": "#9f403d",
+                    "surface-container": "#eaeff1",
+                    "primary-container": "#e5e2e1",
+                    "surface-variant": "#dbe4e7",
+                    "secondary": "#4f6174",
+                    "primary-dim": "#535252",
+                    "surface-container-high": "#e3e9ec",
+                    "on-tertiary": "#f9f9f9",
+                    "on-tertiary-fixed": "#484a4a",
+                    "surface": "#f8f9fa",
+                    "background": "#f8f9fa",
+                    "inverse-primary": "#ffffff",
+                    "tertiary-dim": "#525354",
+                    "on-secondary": "#f7f9ff",
+                    "on-primary-fixed": "#403f3f",
+                    "secondary-fixed": "#d1e4fb",
+                    "primary": "#5f5e5e",
+                    "on-primary": "#faf7f6",
+                    "on-secondary-fixed-variant": "#4b5d70",
+                    "secondary-dim": "#435568",
+                    "tertiary-container": "#f4f3f3",
+                    "surface-bright": "#f8f9fa",
+                    "on-error-container": "#752121",
+                    "on-tertiary-fixed-variant": "#656667",
+                    "on-background": "#2b3437",
+                    "on-tertiary-container": "#5a5c5c",
+                    "outline": "#737c7f",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "on-secondary-fixed": "#2f4153",
+                    "primary-fixed": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #2b3437; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .tonal-shift { transition: background-color 0.5s ease; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-50/80 dark:bg-neutral-900/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 md:px-20 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-bold tracking-tighter text-neutral-900 dark:text-white font-headline" href="#">CURATOR</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-manrope tracking-tight font-medium text-neutral-900 dark:text-white border-b-2 border-neutral-900 dark:border-white pb-1 transition-all duration-300 ease-in-out" href="#">Home</a>
+<a class="font-manrope tracking-tight font-medium text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Shop</a>
+<a class="font-manrope tracking-tight font-medium text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-all duration-300 ease-in-out" href="#">Cart</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:block relative">
+<input class="bg-surface-container-low border-none rounded-full px-6 py-2 text-sm w-64 focus:ring-1 focus:ring-outline-variant font-body" placeholder="Search objects..." type="text"/>
+</div>
+<button class="scale-95 active:scale-100 transition-transform text-neutral-800 dark:text-neutral-100">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[870px] flex items-center px-8 md:px-20 py-12 overflow-hidden bg-surface">
+<div class="grid grid-cols-1 md:grid-cols-12 w-full max-w-screen-2xl mx-auto gap-12 items-center">
+<div class="md:col-span-6 z-10">
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tighter leading-none mb-8 text-on-surface">
+                        The Art of <br/><span class="text-outline">Living Well.</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-md mb-10 leading-relaxed">
+                        A curated collection of objects that balance functional precision with editorial character. Designed for the modern minimalist.
+                    </p>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-md font-headline font-bold text-sm tracking-widest uppercase hover:bg-primary-dim transition-all duration-300 shadow-sm active:scale-95">
+                            Shop Now
+                        </button>
+<button class="text-on-surface px-10 py-5 font-headline font-bold text-sm tracking-widest uppercase hover:underline decoration-2 underline-offset-8 transition-all">
+                            View Lookbook
+                        </button>
+</div>
+</div>
+<div class="md:col-span-6 relative h-[600px] md:h-[700px]">
+<div class="absolute inset-0 bg-surface-container-high translate-x-8 translate-y-8 rounded-xl -z-10"></div>
+<img alt="Editorial Interior" class="w-full h-full object-cover rounded-xl shadow-2xl" data-alt="Minimalist interior with a sculptural chair and abstract art piece in a sun-drenched loft with warm neutral tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6GFbh-ZbYi6S4dZmFaPbgSjc0uNtWpDwMN0WbuWbx4gR88nuvBHoxoXSuHo2a017gBc4adgcfesnpAz8rO_PeT_j40DaSCms_upAt9no4MtmvN-lvgXTTDh0ttnIZQn4Fz7be3g-H4oqeXuh13YghHr93NjZWECdl8ZT6ap327KbQHHxAZ7yksQJRStLG2VfSrR_frxZzvv4DAn3rLk8-zznQrcQm6A1LPrURbEY0XQSaKDKCmGn-RHIdSUeWLrbRkADluXRpQSjR"/>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-32 px-8 md:px-20 bg-surface-container-low transition-colors duration-700">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label text-xs tracking-[0.2em] uppercase text-outline-variant mb-4 block">New Collection</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface">Featured Objects</h2>
+</div>
+<a class="hidden md:block font-headline text-sm font-bold tracking-widest uppercase text-primary hover:text-primary-dim border-b border-primary pb-1" href="#">
+                        View All Items
+                    </a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-20 gap-x-12">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 01" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Matte charcoal grey ceramic vase with organic curves against a clean white background with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACZty4EoZjd9DHNBjzxsc78EKk6Tpc5_iSNW_lwPmhRifo2jJs2PBXjMOv4oHQy6xRVPXvCpmtzUFbSaKPKfj1zjgAnUWJfKg3B7UPNDYGdhCjO25JS0ZYAGFKfT-SQTryoGGN2Jevl2ez3Y3XUYIzwcSHN-OwaZ9qa1kc-pm_16QlpzsfS8mzVMJiFZFPk-rYrrlrp7ubi7y6DwbD0sGZAabjgaWO_XVmiFg9h-CncjjkpQDsTB5Zs2GJTF6cFjYcayRLHqM_ZQup"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Mono Ceramic Vase</h3>
+<p class="font-body text-sm text-on-surface-variant">Limited Edition Slate</p>
+</div>
+<span class="font-headline font-bold text-lg">$145.00</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 02" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist luxury wristwatch with a clean white face and brushed silver mesh band on a marble slab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnQxPk17-B7maFVkWC8m4EgoLHjMu7ov6iKNc1J0HDofVCHO8MdD0AVT9p7uv6ShooNzh4TQwB4iPSX7AwcyqLp1zau5JjzmR_CExNzsBaHGO0c_wfhoKeXz4GnZBfu_-JXgxKB0q3Z6aNcGcDZtXIEkiC9chcBMn4QnBhV1CqZhsnF5fcd3DHXTLlKfbbbMvpmjpk3E--KdJUrlsF9haX1HU24IF6ZezlLLtKDlFP4rZbOLopyCkJphnLsvh14WYSOM3zD9ehO1c2"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Tactile Watch No. 4</h3>
+<p class="font-body text-sm text-on-surface-variant">Brushed Steel / White</p>
+</div>
+<span class="font-headline font-bold text-lg">$320.00</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 03" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Designer wooden lounge chair with curved oak frame and cream textile upholstery in a minimalist corner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ_94Jaqor1S43hjIp4mH5KYlib5axATM8kAqlsX_58bJ9m8ldPr_kI3dqXT9ZwD-vXfKSQ_qH2NtFwiKRhJ6oMVf436lwAw8LkOxxVejMVAKaZz0uzt8jzOA_mLw8bjOhQe03GH0i3YRuPqQoD2HehdpcQe3F_LG2RxhFPUlxtDdAxOLp9DvCOxUUHeQixE9cYedvpfYbmAz717APmBVwVQt_U_fFbPhLO5xTBnztYAzrOMcfOS0TG0nyy3TNhSx-FgDGbAa0D83B"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Curved Lounge Chair</h3>
+<p class="font-body text-sm text-on-surface-variant">Natural Oak / Linen</p>
+</div>
+<span class="font-headline font-bold text-lg">$1,890.00</span>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 04" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional grade studio headphones in matte black with premium leather ear pads on a wooden desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv1_yqIPPnxrmjARO9NMMvy4VGXIMAzfxsyL0sWmGmQTd88OgAdePwSnZze0GwO_4bXJ1R8WrwiJp7w_qFJaovUu4fQeYPgEwin6XN2CO1FX7We3rXS1zMOEWukzVP1vgWxaGvQk1sRjPpaaHynJiH_6utrlDY6NuWgM0d2RJna6qRfKrtc5pH5w9V5ARSIbD6Dno0P25euURugCYzXQ5aY4h6N4jMyp8swlKwKG48h5WKnVMaDXckbabrE2dQJoXWSv4DK1nv9Wow"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Aural Studio Headphones</h3>
+<p class="font-body text-sm text-on-surface-variant">Obsidian Finish</p>
+</div>
+<span class="font-headline font-bold text-lg">$450.00</span>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 05" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Set of three aesthetic glass perfume bottles with minimalist labels on a frosted glass surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZIXZuRXNNl0xcYm5Of2j7csl0mJ__L3nzpZ0pb81q5BC0Eggew5tWEJeTEXPibrLagQluiRbWRn-_lCfYkvR1uYm92OS_CrXJ1CsSu_5HdxBKekLm2SjzGWlNXTvFDPMPZCXc0I0rvNUDpkZlB92SfG4eMU6adsZwnCPL2HQ3kDFUEuXlnrXmBE2lhHLoSb890IQ0QAPcxCrFP6RqYE1wZ6cIC7jNdXtWmYHN9VP-LLfXzanyKBj-iNezaVZb_fv8CO-sVsz0cmyP"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Scent Trio Collection</h3>
+<p class="font-body text-sm text-on-surface-variant">Notes of Cedar &amp; Bergamot</p>
+</div>
+<span class="font-headline font-bold text-lg">$210.00</span>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="relative aspect-[4/5] overflow-hidden bg-surface-container-lowest rounded-xl mb-6">
+<img alt="Object 06" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stack of oversized minimalist coffee table books with textured covers and simple typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXvc64Tu9oGZ2r_UlLg6z9vgn-n9GZXv_gSrldmqc_RQGvAmbG0wahkDbtfTSh6qA3wCFgz_zPX6zgfyrJaMVwl9xQCv645hEjh8JMHuowT4ai3uBJ_5Xi0ExiuMxppPoP3JNi7J6OGYNF1mRmAulz57vufLi_keSF7NK3OCpxTTl-HwmkM59eyvzIKcBSwey4LKF6eRFc3GCS7y3NrMr8-saK2PHpvXKfrACSqCbMSc0WjEbnTLJXS4N2gH5GwXwNZ0vve5bwbTeH"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl font-medium text-on-surface mb-1">Architectural Monographs</h3>
+<p class="font-body text-sm text-on-surface-variant">Set of 4 Bound Volumes</p>
+</div>
+<span class="font-headline font-bold text-lg">$180.00</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Storytelling Bento -->
+<section class="py-32 px-8 md:px-20 bg-surface">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-8 h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest p-12 flex flex-col justify-end rounded-xl relative overflow-hidden group">
+<img alt="Background Texture" class="absolute inset-0 w-full h-full object-cover opacity-10 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000" data-alt="Wide shot of a serene beach at dawn with calm blue water and pale sand reflecting the soft sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHMQ_wZ9c0_IQTpUBi28CdmMykLomS_fFiGCeJSK1xsSJdHHqIr1JJzukC9gmsgy-tBaZZd636Zvbhacoa1AzLSHwFC2nqAZp0_Tg-nkRLASvmkuxI8xzB6786C5ncKvclre3E3rIa5YarmiHETFHuZ8rD6gfDwwy8G2emW5a6SxxYbFRm7Pj8QjaIhWA6DicxL0dLHPLS9bgZklMHpig4u-mCRqJiZtnBpOuuPcYzaDu6kRbxhBOFJ1eo83U1U2dm7ky985Ipq0ev"/>
+<div class="relative z-10">
+<h2 class="font-headline text-4xl font-bold mb-6 text-on-surface">Join the Curation.</h2>
+<p class="font-body text-on-surface-variant mb-8 max-w-sm">Receive weekly editorial insights on design, architecture, and lifestyle directly in your inbox.</p>
+<form class="flex gap-4">
+<input class="flex-1 bg-surface-container-low border-none rounded-md px-6 font-body text-sm focus:ring-1 focus:ring-primary" placeholder="Email Address" type="email"/>
+<button class="bg-on-surface text-surface px-8 py-4 rounded-md font-headline font-bold text-xs tracking-widest uppercase hover:bg-primary transition-colors">Join</button>
+</form>
+</div>
+</div>
+<div class="md:col-span-2 md:row-span-1 bg-surface-container-high p-12 flex flex-col justify-center rounded-xl">
+<h3 class="font-headline text-2xl font-bold mb-4">Sustainability First</h3>
+<p class="font-body text-on-surface-variant">Every object in our store is selected based on its environmental impact and lasting quality. Buy less, but better.</p>
+</div>
+<div class="md:col-span-1 md:row-span-1 bg-primary text-on-primary p-12 flex flex-col justify-center rounded-xl group cursor-pointer overflow-hidden relative">
+<span class="material-symbols-outlined text-4xl mb-4 group-hover:-translate-y-2 transition-transform" data-icon="local_shipping">local_shipping</span>
+<h3 class="font-headline font-bold mb-2">Global Shipping</h3>
+<p class="text-xs opacity-80 uppercase tracking-widest font-label">Available Worldwide</p>
+</div>
+<div class="md:col-span-1 md:row-span-1 bg-surface-container-highest p-12 flex flex-col justify-center rounded-xl group cursor-pointer overflow-hidden relative">
+<span class="material-symbols-outlined text-4xl mb-4 group-hover:rotate-12 transition-transform" data-icon="verified">verified</span>
+<h3 class="font-headline font-bold mb-2">Lifetime Warranty</h3>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-label">On All Furniture</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 md:px-20 bg-neutral-100 dark:bg-neutral-950">
+<div class="flex flex-col md:flex-row justify-between items-start gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-6">
+<span class="text-lg font-bold text-neutral-900 dark:text-white font-headline">CURATOR</span>
+<p class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 max-w-xs leading-relaxed">
+                    © 2024 THE EDITORIAL MINIMALIST. ALL RIGHTS RESERVED.
+                </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-inter text-xs tracking-widest uppercase font-bold text-neutral-900 dark:text-white">Shop</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors" href="#">Journal</a>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors" href="#">Sustainability</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-inter text-xs tracking-widest uppercase font-bold text-neutral-900 dark:text-white">Support</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors" href="#">Shipping</a>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors" href="#">Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-inter text-xs tracking-widest uppercase font-bold text-neutral-900 dark:text-white">Legal</span>
+<a class="font-inter text-xs tracking-widest uppercase text-neutral-400 dark:text-neutral-500 hover:text-neutral-900 dark:hover:text-white transition-colors" href="#">Privacy</a>
+</div>
+</div>
+<div class="flex gap-6">
+<a class="text-neutral-400 hover:text-neutral-900 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+<a class="text-neutral-400 hover:text-neutral-900 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
